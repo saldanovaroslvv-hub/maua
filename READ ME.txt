@@ -1,0 +1,2 @@
+Hi its commands this app 
+Commands: maua pause, maua wait for seconds, maua say "text", maua error "text", maua clear
